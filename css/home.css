@@ -1,0 +1,99 @@
+/* ============================================
+   Homepage Styles
+   ============================================ */
+
+/* Hero Section */
+.hero {
+  padding: 80px 0 60px;
+}
+
+.hero__content {
+  max-width: 860px;
+}
+
+.hero__title {
+  margin-bottom: 32px;
+}
+
+.hero__bio {
+  max-width: 720px;
+}
+
+/* Case Studies Section */
+.case-studies {
+  padding: 40px 0 80px;
+}
+
+.case-study-card {
+  padding: 60px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.case-study-card:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.case-study-card__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.case-study-card__year {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.case-study-card__description {
+  margin-bottom: 24px;
+  max-width: 720px;
+}
+
+.case-study-card__image {
+  margin-top: 32px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.case-study-card__image img {
+  width: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.case-study-card:hover .case-study-card__image img {
+  transform: scale(1.02);
+}
+
+.case-study-card__video {
+  margin-top: 32px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.case-study-card__video video {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 40px 0;
+  }
+
+  .case-study-card {
+    padding: 40px 0;
+  }
+
+  .case-study-card__header {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

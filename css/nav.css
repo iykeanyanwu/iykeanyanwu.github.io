@@ -1,0 +1,220 @@
+/* ============================================
+   Navigation Styles
+   ============================================ */
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 20px 0;
+  background-color: rgba(18, 20, 29, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.nav__logo {
+  display: flex;
+  align-items: center;
+}
+
+.nav__logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+/* Roll hover animation for nav links */
+.nav__link {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  height: 1.5em;
+  line-height: 1.5em;
+  color: var(--color-white);
+  font-size: 16px;
+  font-family: var(--font-body);
+}
+
+.nav__link-text {
+  display: block;
+  transition: transform var(--transition-medium);
+}
+
+.nav__link-text--hover {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  display: block;
+  transition: transform var(--transition-medium);
+}
+
+.nav__link:hover .nav__link-text {
+  transform: translateY(-100%);
+}
+
+.nav__link:hover .nav__link-text--hover {
+  transform: translateY(-100%);
+}
+
+/* Mobile hamburger */
+.nav__hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 4px;
+  z-index: 200;
+}
+
+.nav__hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: var(--color-white);
+  transition: transform var(--transition-medium), opacity var(--transition-medium);
+}
+
+.nav__hamburger.is-active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.nav__hamburger.is-active span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav__hamburger.is-active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Mobile overlay menu */
+.nav__mobile-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--color-bg);
+  z-index: 99;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  opacity: 0;
+  transition: opacity var(--transition-medium);
+}
+
+.nav__mobile-overlay.is-open {
+  display: flex;
+  opacity: 1;
+}
+
+.nav__mobile-overlay .nav__link {
+  font-size: 32px;
+  height: 1.5em;
+  line-height: 1.5em;
+}
+
+/* ============================================
+   Footer Styles
+   ============================================ */
+
+.footer {
+  padding: 40px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--container-max-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+.footer__copyright {
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.footer__links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer__link {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  height: 1.5em;
+  line-height: 1.5em;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  font-family: var(--font-body);
+  transition: color var(--transition-fast);
+}
+
+.footer__link-text {
+  display: block;
+  transition: transform var(--transition-medium);
+}
+
+.footer__link-text--hover {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  display: block;
+  transition: transform var(--transition-medium);
+  color: var(--color-text-primary);
+}
+
+.footer__link:hover .footer__link-text {
+  transform: translateY(-100%);
+}
+
+.footer__link:hover .footer__link-text--hover {
+  transform: translateY(-100%);
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+
+@media (max-width: 768px) {
+  .nav__links {
+    display: none;
+  }
+
+  .nav__hamburger {
+    display: flex;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+
+  .footer__links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+}

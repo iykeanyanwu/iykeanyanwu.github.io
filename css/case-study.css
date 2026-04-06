@@ -1,0 +1,201 @@
+/* ============================================
+   Case Study Page Styles (Shared Template)
+   ============================================ */
+
+/* Hero Section */
+.cs-hero {
+  padding: 80px 0 60px;
+}
+
+.cs-hero__company {
+  margin-bottom: 8px;
+}
+
+.cs-hero__subtitle {
+  margin-bottom: 24px;
+}
+
+.cs-hero__summary {
+  margin-bottom: 48px;
+  max-width: 720px;
+}
+
+/* Metadata Grid */
+.cs-meta {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.cs-meta__item {}
+
+.cs-meta__label {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.cs-meta__value {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* Cover Image */
+.cs-cover {
+  margin-bottom: 80px;
+}
+
+.cs-cover img,
+.cs-cover video {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Content Sections */
+.cs-section {
+  padding: 60px 0;
+}
+
+.cs-section__title {
+  margin-bottom: 24px;
+}
+
+.cs-section__text {
+  margin-bottom: 40px;
+  max-width: 720px;
+}
+
+.cs-section__image {
+  margin: 40px 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.cs-section__image img,
+.cs-section__image video {
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Stats Grid (used in Hetrics) */
+.cs-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 40px 0;
+}
+
+.cs-stat__number {
+  font-family: var(--font-body);
+  font-size: 48px;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  margin-bottom: 8px;
+}
+
+.cs-stat__label {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+/* Feature List (used in Hetrics) */
+.cs-features {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 40px 0;
+}
+
+.cs-feature__title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: 8px;
+}
+
+.cs-feature__description {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  max-width: 640px;
+}
+
+/* Two-column Image Grid */
+.cs-image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin: 40px 0;
+}
+
+.cs-image-grid img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Three-column Image Grid */
+.cs-image-grid--three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+
+@media (max-width: 1024px) {
+  .cs-meta {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cs-stats {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cs-hero {
+    padding: 40px 0;
+  }
+
+  .cs-meta {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .cs-section {
+    padding: 40px 0;
+  }
+
+  .cs-stats {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .cs-image-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cs-image-grid--three {
+    grid-template-columns: 1fr;
+  }
+
+  .cs-stat__number {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cs-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .cs-cover {
+    margin-bottom: 40px;
+  }
+}
