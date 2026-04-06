@@ -26,10 +26,10 @@
   align-items: center;
 }
 
-.nav__logo img {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
+.nav__logo svg {
+  width: 24px;
+  height: 31px;
+  display: block;
 }
 
 .nav__links {

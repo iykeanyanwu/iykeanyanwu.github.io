@@ -4,7 +4,6 @@ qa-*.png
 final-*.png
 01-*.png
 dev-artifacts/
-# dev-artifacts/
 
 # macOS
 .DS_Store
