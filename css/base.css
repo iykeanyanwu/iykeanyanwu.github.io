@@ -3,7 +3,17 @@
    ============================================ */
 
 /* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+/* Canela (self-hosted) */
+@font-face {
+  font-family: 'Canela';
+  src: url('../fonts/Canela-Regular.woff2') format('woff2'),
+       url('../fonts/Canela-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 /* CSS Custom Properties */
 :root {
@@ -17,12 +27,12 @@
   --color-white: #FFFFFF;
 
   /* Typography */
-  --font-display: 'Cormorant', serif;
+  --font-display: 'Canela', serif;
   --font-body: 'DM Sans', sans-serif;
 
   /* Spacing */
-  --container-max-width: 1200px;
-  --container-padding: 40px;
+  --container-max-width: 1400px;
+  --container-padding: 80px;
 
   /* Transitions */
   --transition-fast: 0.2s ease;
@@ -270,7 +280,8 @@ button {
   }
 
   .heading-xl {
-    font-size: 40px;
+    font-size: 36px;
+    line-height: 48px;
     letter-spacing: -1px;
   }
 
@@ -306,5 +317,10 @@ button {
 
   .section {
     padding: 40px 0;
+  }
+
+  .heading-xl {
+    font-size: 36px;
+    line-height: 48px;
   }
 }

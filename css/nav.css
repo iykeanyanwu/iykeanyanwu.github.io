@@ -6,10 +6,10 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  padding: 20px 0;
-  background-color: rgba(18, 20, 29, 0.85);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  padding: 24px 0;
+  background-color: #12141D;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
 }
 
 .nav__inner {
@@ -22,20 +22,38 @@
 }
 
 .nav__logo {
-  display: flex;
+  display: inline-flex;
   align-items: center;
+  position: relative;
+  width: 28px;
+  height: 28px;
 }
 
 .nav__logo svg {
-  width: 24px;
-  height: 31px;
-  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  transition: opacity 0.15s ease;
+}
+
+.nav__logo-hover {
+  opacity: 0;
+}
+
+.nav__logo:hover .nav__logo-default {
+  opacity: 0;
+}
+
+.nav__logo:hover .nav__logo-hover {
+  opacity: 1;
 }
 
 .nav__links {
   display: flex;
   align-items: center;
-  gap: 32px;
+  gap: 24px;
 }
 
 /* Roll hover animation for nav links */
@@ -165,7 +183,7 @@
   display: inline-block;
   height: 1.5em;
   line-height: 1.5em;
-  color: var(--color-text-muted);
+  color: var(--color-text-primary);
   font-size: 14px;
   font-family: var(--font-body);
   transition: color var(--transition-fast);
