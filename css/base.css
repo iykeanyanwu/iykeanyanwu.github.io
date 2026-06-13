@@ -181,25 +181,34 @@ button {
   font-size: 16px;
   font-weight: 400;
   border-radius: 24px;
-  transition: opacity var(--transition-fast), transform var(--transition-fast);
   white-space: nowrap;
-}
-
-.btn:hover {
-  opacity: 0.85;
-  transform: translateY(-1px);
+  outline: 1px solid transparent;
+  outline-offset: -1px;
+  transition: background-color 0.2s ease, color 0.2s ease, outline 0.2s ease;
 }
 
 .btn-primary {
   background-color: var(--color-button-bg);
   color: var(--color-button-text);
-  padding: 12px 24px;
+  padding: 11px 24px 12px;
+}
+
+.btn-primary:hover {
+  background-color: transparent;
+  color: var(--color-text-primary);
+  outline: 1px solid #2E2E2E;
 }
 
 .btn-nav {
   background-color: var(--color-button-bg);
   color: var(--color-button-text);
-  padding: 8px 16px;
+  padding: 7px 16px 8px;
+}
+
+.btn-nav:hover {
+  background-color: transparent;
+  color: var(--color-text-primary);
+  outline: 1px solid #2E2E2E;
 }
 
 /* Scroll Animations */
