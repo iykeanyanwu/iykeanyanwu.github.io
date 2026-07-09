@@ -60,9 +60,7 @@
   flex-shrink: 0;
 }
 
-.case-study-card__description {
-  max-width: 720px;
-}
+
 
 .case-study-card__image {
   border-radius: 20px;
