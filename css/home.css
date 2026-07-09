@@ -29,6 +29,9 @@
 /* Case Studies Section */
 .case-studies {
   padding: 100px 0 40px;
+}
+
+.case-studies .container {
   display: flex;
   flex-direction: column;
   gap: 140px;
@@ -104,7 +107,7 @@
     padding: 40px 0;
   }
 
-  .case-studies {
+  .case-studies .container {
     gap: 80px;
   }
 
