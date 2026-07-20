@@ -229,9 +229,14 @@
     text-align: center;
   }
 
+  .footer__copyright {
+    order: 2;
+  }
+
   .footer__links {
     flex-wrap: wrap;
     justify-content: center;
     gap: 16px;
+    order: 1;
   }
 }
