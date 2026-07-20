@@ -40,25 +40,36 @@
   function initMobileMenu() {
     const hamburger = document.querySelector('.nav__hamburger');
     const overlay = document.querySelector('.nav__mobile-overlay');
+    const closeBtn = document.querySelector('.nav__mobile-close');
 
     if (!hamburger || !overlay) return;
 
+    function openMenu() {
+      hamburger.classList.add('is-active');
+      overlay.classList.add('is-open');
+    }
+
+    function closeMenu() {
+      hamburger.classList.remove('is-active');
+      overlay.classList.remove('is-open');
+    }
+
     hamburger.addEventListener('click', () => {
-      hamburger.classList.toggle('is-active');
-      overlay.classList.toggle('is-open');
-      document.body.style.overflow = overlay.classList.contains('is-open')
-        ? 'hidden'
-        : '';
+      if (overlay.classList.contains('is-open')) {
+        closeMenu();
+      } else {
+        openMenu();
+      }
     });
+
+    if (closeBtn) {
+      closeBtn.addEventListener('click', closeMenu);
+    }
 
     // Close menu when clicking a link
     const overlayLinks = overlay.querySelectorAll('a');
     overlayLinks.forEach((link) => {
-      link.addEventListener('click', () => {
-        hamburger.classList.remove('is-active');
-        overlay.classList.remove('is-open');
-        document.body.style.overflow = '';
-      });
+      link.addEventListener('click', closeMenu);
     });
   }
 
