@@ -7,33 +7,42 @@
 }
 
 .photography-hero__title {
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
 .photography-hero__description {
-  max-width: 640px;
+  max-width: 1000px;
 }
 
-/* Masonry Gallery */
+/* Gallery Grid */
 .gallery {
   padding: 40px 0 80px;
 }
 
 .gallery__grid {
-  columns: 2;
-  column-gap: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.gallery__row {
+  display: flex;
+  gap: 40px;
+}
+
+.gallery__row .gallery__item {
+  flex: 1;
+  width: calc(50% - 20px);
 }
 
 .gallery__item {
-  break-inside: avoid;
-  margin-bottom: 24px;
-  overflow: hidden;
-  border-radius: 8px;
   position: relative;
+  overflow: hidden;
 }
 
 .gallery__item img {
   width: 100%;
+  height: 100%;
   display: block;
   object-fit: cover;
   transition: transform var(--transition-slow);
@@ -41,6 +50,19 @@
 
 .gallery__item:hover img {
   transform: scale(1.03);
+}
+
+.gallery__item--tall {
+  height: 750px;
+}
+
+.gallery__item--short {
+  height: 355px;
+}
+
+.gallery__item--full {
+  width: 100%;
+  height: 775px;
 }
 
 .gallery__item-caption {
@@ -109,6 +131,59 @@
 
 
 /* ============================================
+   Photography Light Mode Overrides
+   ============================================ */
+
+.page-photography {
+  background-color: #F7F7F7;
+}
+
+.page-photography .nav {
+  background-color: #F7F7F7;
+}
+
+.page-photography .nav__link {
+  color: #12141D;
+}
+
+.page-photography .nav__link-text--hover {
+  color: #12141D;
+}
+
+.page-photography .nav__hamburger span {
+  background-color: #12141D;
+}
+
+.page-photography .nav__mobile-overlay {
+  background-color: #F7F7F7;
+}
+
+.page-photography .photography-hero__title {
+  color: #12141D;
+}
+
+.page-photography .photography-hero__description {
+  color: #12141D;
+}
+
+.page-photography .footer__link,
+.page-photography .footer__link-text--hover {
+  color: #12141D;
+}
+
+.page-photography .btn-nav {
+  background-color: #12141D;
+  color: #FAFAFA;
+  outline: none;
+}
+
+.page-photography .btn-nav:hover {
+  background-color: transparent;
+  color: #12141D;
+  outline: 1px solid #808080;
+}
+
+/* ============================================
    Responsive
    ============================================ */
 
@@ -118,7 +193,28 @@
   }
 
   .gallery__grid {
-    columns: 1;
+    gap: 24px;
+  }
+
+  .gallery__row {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .gallery__row .gallery__item {
+    width: 100%;
+  }
+
+  .gallery__item--tall {
+    height: 560px;
+  }
+
+  .gallery__item--short {
+    height: 280px;
+  }
+
+  .gallery__item--full {
+    height: 400px;
   }
 
   .gallery__item-caption {
