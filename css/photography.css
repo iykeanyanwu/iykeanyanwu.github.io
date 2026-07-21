@@ -70,13 +70,13 @@
 
 .about__layout {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 60px;
+  grid-template-columns: minmax(0, 533px) 1fr;
+  gap: 40px;
   align-items: start;
 }
 
 .about__image {
-  border-radius: 12px;
+  border-radius: 20px;
   overflow: hidden;
 }
 
@@ -88,18 +88,25 @@
 .about__content {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 16px;
+}
+
+.about__body .about__text + .about__text {
+  margin-top: 28px;
 }
 
 .about__title {
-  margin-bottom: 16px;
+  font-size: 64px;
+  line-height: 76.80px;
 }
 
 .about__text {
   font-size: 20px;
-  line-height: 1.6;
-  color: var(--color-white);
+  line-height: 28px;
+  color: var(--color-text-secondary);
 }
+
+
 
 /* ============================================
    Responsive
@@ -125,5 +132,19 @@
 
   .about-hero {
     padding: 40px 0;
+  }
+
+  .about__title {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .about__text {
+    font-size: 18px;
+    line-height: 25.20px;
+  }
+
+  .about__body .about__text + .about__text {
+    margin-top: 25px;
   }
 }

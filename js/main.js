@@ -40,7 +40,6 @@
   function initMobileMenu() {
     const hamburger = document.querySelector('.nav__hamburger');
     const overlay = document.querySelector('.nav__mobile-overlay');
-    const closeBtn = document.querySelector('.nav__mobile-close');
 
     if (!hamburger || !overlay) return;
 
@@ -62,15 +61,20 @@
       }
     });
 
-    if (closeBtn) {
-      closeBtn.addEventListener('click', closeMenu);
-    }
-
-    // Close menu when clicking a link
     const overlayLinks = overlay.querySelectorAll('a');
     overlayLinks.forEach((link) => {
       link.addEventListener('click', closeMenu);
     });
+  }
+
+  // ============================================
+  // Dynamic Copyright Year
+  // ============================================
+  function initCopyrightYear() {
+    const yearEl = document.querySelector('.footer__year');
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
   }
 
   // ============================================
@@ -79,5 +83,6 @@
   document.addEventListener('DOMContentLoaded', () => {
     initScrollAnimations();
     initMobileMenu();
+    initCopyrightYear();
   });
 })();

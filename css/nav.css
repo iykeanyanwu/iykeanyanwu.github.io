@@ -81,6 +81,21 @@
   transition: transform var(--transition-medium);
 }
 
+.nav__link--active {
+  pointer-events: none;
+}
+
+.nav__link--active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #56ECAD;
+  border-radius: 2px 2px 0 0;
+}
+
 .nav__link:hover .nav__link-text {
   transform: translateY(-100%);
 }
@@ -188,10 +203,10 @@
   position: relative;
   overflow: hidden;
   display: inline-block;
-  height: 1.5em;
-  line-height: 1.5em;
+  height: 22px;
+  line-height: 22px;
   color: var(--color-text-primary);
-  font-size: 14px;
+  font-size: 16px;
   font-family: var(--font-body);
   transition: color var(--transition-fast);
 }

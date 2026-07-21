@@ -113,6 +113,10 @@
     padding: 40px 0;
   }
 
+  .case-studies {
+    padding-top: 40px;
+  }
+
   .case-studies .container {
     gap: 80px;
   }
