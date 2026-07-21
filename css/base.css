@@ -289,7 +289,7 @@ button {
 
 @media (max-width: 768px) {
   :root {
-    --container-padding: 24px;
+    --container-padding: 20px;
   }
 
   .heading-xl {
@@ -325,7 +325,7 @@ button {
 
 @media (max-width: 480px) {
   :root {
-    --container-padding: 20px;
+    --container-padding: 16px;
   }
 
   .section {
