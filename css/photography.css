@@ -24,7 +24,6 @@
   grid-template-columns: 1fr 1fr;
   gap: 40px;
   grid-auto-rows: 355px;
-  grid-auto-flow: dense;
 }
 
 .gallery__item {
