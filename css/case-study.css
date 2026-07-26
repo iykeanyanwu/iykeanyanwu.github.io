@@ -10,13 +10,13 @@
 .cs-hero .container {
   display: flex;
   flex-direction: column;
-  gap: 80px;
+  gap: 140px;
 }
 
 .cs-hero__title-group {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 15px;
 }
 
 .cs-hero__company {
@@ -33,29 +33,28 @@
 }
 
 .cs-hero__summary {
-  margin-bottom: 48px;
-  max-width: 1000px;
+  margin-bottom: 0;
 }
 
 /* Metadata Grid */
 .cs-meta {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-  margin-bottom: 48px;
+  gap: 12px;
+  margin-bottom: 0;
 }
 
 .cs-meta__item {}
 
 .cs-meta__label {
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--color-text-secondary);
   margin-bottom: 8px;
 }
 
 .cs-meta__value {
-  font-size: 14px;
+  font-size: 16px;
   color: var(--color-text-muted);
   line-height: 1.6;
 }
@@ -68,7 +67,7 @@
 .cs-cover img,
 .cs-cover video {
   width: 100%;
-  border-radius: 12px;
+  border-radius: 20px;
   object-fit: cover;
 }
 
@@ -83,12 +82,11 @@
 
 .cs-section__text {
   margin-bottom: 40px;
-  max-width: 720px;
 }
 
 .cs-section__image {
   margin: 40px 0;
-  border-radius: 12px;
+  border-radius: 20px;
   overflow: hidden;
 }
 
@@ -181,7 +179,7 @@
   }
 
   .cs-hero .container {
-    gap: 40px;
+    gap: 80px;
   }
 
   .cs-hero__title-group {
