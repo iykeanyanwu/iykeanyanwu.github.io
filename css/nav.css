@@ -257,9 +257,9 @@
   }
 
   .footer__links {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 16px;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
     order: 1;
   }
 }
