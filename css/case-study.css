@@ -161,7 +161,7 @@
 .cs-image-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
+  gap: 40px;
   margin: 40px 0;
 }
 
