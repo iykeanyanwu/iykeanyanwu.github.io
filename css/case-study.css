@@ -79,16 +79,16 @@
   margin-bottom: 140px;
 }
 
-.cs-section:last-of-type {
-  margin-bottom: 0;
-}
-
 .cs-section__title {
   margin-bottom: 16px;
 }
 
 .cs-section__text {
   margin-bottom: 40px;
+}
+
+.cs-section__text:last-child {
+  margin-bottom: 0;
 }
 
 .cs-section__image {
@@ -119,7 +119,7 @@
 .cs-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 40px;
+  gap: 32px;
 }
 
 .cs-stat__number {
@@ -163,6 +163,10 @@
   grid-template-columns: repeat(2, 1fr);
   gap: 24px;
   margin: 40px 0;
+}
+
+.cs-image-grid:last-child {
+  margin-bottom: 0;
 }
 
 .cs-image-grid img {
@@ -256,10 +260,6 @@
     margin-bottom: 80px;
   }
 
-  .cs-section:last-of-type {
-    margin-bottom: 0;
-  }
-
   .cs-section__title {
     margin-bottom: 16px;
   }
@@ -270,7 +270,7 @@
 
   .cs-stats {
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 40px;
   }
 
   .cs-image-grid {
