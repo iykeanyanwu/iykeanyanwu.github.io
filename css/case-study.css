@@ -138,23 +138,39 @@
 
 /* Feature List (used in Hetrics) */
 .cs-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.cs-feature {
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 24px;
+}
+
+.cs-feature__icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 16px;
+  border: 1px solid #808080;
+  overflow: hidden;
+}
+
+.cs-feature__icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .cs-feature__title {
-  font-family: var(--font-display);
-  font-size: 24px;
-  font-weight: 500;
-  color: var(--color-text-primary);
-  margin-bottom: 8px;
-}
-
-.cs-feature__description {
-  font-size: 16px;
-  color: var(--color-text-muted);
-  max-width: 640px;
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+  margin-bottom: 0;
 }
 
 /* Two-column Image Grid */
@@ -279,6 +295,19 @@
 
   .cs-image-grid--three {
     grid-template-columns: 1fr;
+  }
+
+  .cs-features {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .cs-feature {
+    gap: 15px;
+  }
+
+  .cs-feature__title {
+    font-size: 18px;
   }
 
   .cs-stat__number {
