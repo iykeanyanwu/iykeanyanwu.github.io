@@ -101,6 +101,10 @@
   margin-top: 40px;
 }
 
+.cs-section__image + .cs-section__image {
+  margin-top: 40px;
+}
+
 .cs-section__image img,
 .cs-section__image video {
   width: 100%;
