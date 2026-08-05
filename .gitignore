@@ -1,0 +1,12 @@
+# Local dev / QA artifacts to ignore
+.playwright-mcp/
+qa-*.png
+final-*.png
+01-*.png
+dev-artifacts/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log

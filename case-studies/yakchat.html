@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yakchat—a conversational tool integrating SMS functionality into Microsoft Teams and Microsoft 365, aims to expand its user base and improve the overall messaging experience by incorporating a widely-used messaging service.">
+  <title>Yakchat: Integrating WhatsApp Chat | Iyke Anyanwu</title>
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iykeanyanwu.com/case-studies/yakchat.html">
+  <meta property="og:title" content="Yakchat: Integrating WhatsApp Chat | Iyke Anyanwu">
+  <meta property="og:description" content="Yakchat—a conversational tool integrating SMS functionality into Microsoft Teams and Microsoft 365, aims to expand its user base and improve the overall messaging experience by incorporating a widely-used messaging service.">
+  <meta property="og:image" content="https://iykeanyanwu.com/assets/images/social-preview.png">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Yakchat: Integrating WhatsApp Chat | Iyke Anyanwu">
+  <meta name="twitter:description" content="Yakchat—a conversational tool integrating SMS functionality into Microsoft Teams and Microsoft 365, aims to expand its user base and improve the overall messaging experience by incorporating a widely-used messaging service.">
+  <meta name="twitter:image" content="https://iykeanyanwu.com/assets/images/social-preview.png">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/nav.css">
+  <link rel="stylesheet" href="../css/case-study.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="/" class="nav__logo" aria-label="Home">
+        <svg class="nav__logo-default" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g clip-path="url(#yak-logo-default-clip)">
+            <g clip-path="url(#yak-logo-default-clip2)">
+              <path d="M0 2C0 0.895 0.895 0 2 0C3.105 0 4 0.895 4 2C4 3.105 3.105 4 2 4C0.895 4 0 3.105 0 2Z" fill="white"/>
+              <path d="M8 2C8 0.895 8.895 0 10 0C11.105 0 12 0.895 12 2C12 3.105 11.105 4 10 4C8.895 4 8 3.105 8 2Z" fill="white"/>
+              <path d="M16 2C16 0.895 16.895 0 18 0C19.105 0 20 0.895 20 2C20 3.105 19.105 4 18 4C16.895 4 16 3.105 16 2Z" fill="white"/>
+              <path d="M24 2C24 0.895 24.895 0 26 0C27.105 0 28 0.895 28 2C28 3.105 27.105 4 26 4C24.895 4 24 3.105 24 2Z" fill="white"/>
+              <path d="M0 8C0 6.895 0.895 6 2 6C3.105 6 4 6.895 4 8C4 9.105 3.105 10 2 10C0.895 10 0 9.105 0 8Z" fill="#404040"/>
+              <path d="M8 8C8 6.895 8.895 6 10 6C11.105 6 12 6.895 12 8C12 9.105 11.105 10 10 10C8.895 10 8 9.105 8 8Z" fill="white"/>
+              <path d="M16 8C16 6.895 16.895 6 18 6C19.105 6 20 6.895 20 8C20 9.105 19.105 10 18 10C16.895 10 16 9.105 16 8Z" fill="white"/>
+              <path d="M24 8C24 6.895 24.895 6 26 6C27.105 6 28 6.895 28 8C28 9.105 27.105 10 26 10C24.895 10 24 9.105 24 8Z" fill="#404040"/>
+              <path d="M0 14C0 12.895 0.895 12 2 12C3.105 12 4 12.895 4 14C4 15.105 3.105 16 2 16C0.895 16 0 15.105 0 14Z" fill="#404040"/>
+              <path d="M8 14C8 12.895 8.895 12 10 12C11.105 12 12 12.895 12 14C12 15.105 11.105 16 10 16C8.895 16 8 15.105 8 14Z" fill="white"/>
+              <path d="M16 14C16 12.895 16.895 12 18 12C19.105 12 20 12.895 20 14C20 15.105 19.105 16 18 16C16.895 16 16 15.105 16 14Z" fill="white"/>
+              <path d="M24 14C24 12.895 24.895 12 26 12C27.105 12 28 12.895 28 14C28 15.105 27.105 16 26 16C24.895 16 24 15.105 24 14Z" fill="#404040"/>
+              <path d="M0 20C0 18.895 0.895 18 2 18C3.105 18 4 18.895 4 20C4 21.105 3.105 22 2 22C0.895 22 0 21.105 0 20Z" fill="#404040"/>
+              <path d="M8 20C8 18.895 8.895 18 10 18C11.105 18 12 18.895 12 20C12 21.105 11.105 22 10 22C8.895 22 8 21.105 8 20Z" fill="white"/>
+              <path d="M16 20C16 18.895 16.895 18 18 18C19.105 18 20 18.895 20 20C20 21.105 19.105 22 18 22C16.895 22 16 21.105 16 20Z" fill="white"/>
+              <path d="M24 20C24 18.895 24.895 18 26 18C27.105 18 28 18.895 28 20C28 21.105 27.105 22 26 22C24.895 22 24 21.105 24 20Z" fill="#404040"/>
+              <path d="M0 26C0 24.895 0.895 24 2 24C3.105 24 4 24.895 4 26C4 27.105 3.105 28 2 28C0.895 28 0 27.105 0 26Z" fill="white"/>
+              <path d="M8 26C8 24.895 8.895 24 10 24C11.105 24 12 24.895 12 26C12 27.105 11.105 28 10 28C8.895 28 8 27.105 8 26Z" fill="white"/>
+              <path d="M16 26C16 24.895 16.895 24 18 24C19.105 24 20 24.895 20 26C20 27.105 19.105 28 18 28C16.895 28 16 27.105 16 26Z" fill="white"/>
+              <path d="M24 26C24 24.895 24.895 24 26 24C27.105 24 28 24.895 28 26C28 27.105 27.105 28 26 28C24.895 28 24 27.105 24 26Z" fill="white"/>
+            </g>
+          </g>
+          <defs>
+            <clipPath id="yak-logo-default-clip"><rect width="28" height="28" fill="white"/></clipPath>
+            <clipPath id="yak-logo-default-clip2"><rect width="28" height="28" fill="white"/></clipPath>
+          </defs>
+        </svg>
+        <svg class="nav__logo-hover" width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g clip-path="url(#yak-logo-hover-clip)">
+            <g clip-path="url(#yak-logo-hover-clip2)">
+              <path d="M0 2C0 0.895 0.895 0 2 0C3.105 0 4 0.895 4 2C4 3.105 3.105 4 2 4C0.895 4 0 3.105 0 2Z" fill="#56ECAD"/>
+              <path d="M8 2C8 0.895 8.895 0 10 0C11.105 0 12 0.895 12 2C12 3.105 11.105 4 10 4C8.895 4 8 3.105 8 2Z" fill="#56ECAD"/>
+              <path d="M16 2C16 0.895 16.895 0 18 0C19.105 0 20 0.895 20 2C20 3.105 19.105 4 18 4C16.895 4 16 3.105 16 2Z" fill="#56ECAD"/>
+              <path d="M24 2C24 0.895 24.895 0 26 0C27.105 0 28 0.895 28 2C28 3.105 27.105 4 26 4C24.895 4 24 3.105 24 2Z" fill="#56ECAD"/>
+              <path d="M0 8C0 6.895 0.895 6 2 6C3.105 6 4 6.895 4 8C4 9.105 3.105 10 2 10C0.895 10 0 9.105 0 8Z" fill="#404040"/>
+              <path d="M8 8C8 6.895 8.895 6 10 6C11.105 6 12 6.895 12 8C12 9.105 11.105 10 10 10C8.895 10 8 9.105 8 8Z" fill="#56ECAD"/>
+              <path d="M16 8C16 6.895 16.895 6 18 6C19.105 6 20 6.895 20 8C20 9.105 19.105 10 18 10C16.895 10 16 9.105 16 8Z" fill="#56ECAD"/>
+              <path d="M24 8C24 6.895 24.895 6 26 6C27.105 6 28 6.895 28 8C28 9.105 27.105 10 26 10C24.895 10 24 9.105 24 8Z" fill="#404040"/>
+              <path d="M0 14C0 12.895 0.895 12 2 12C3.105 12 4 12.895 4 14C4 15.105 3.105 16 2 16C0.895 16 0 15.105 0 14Z" fill="#404040"/>
+              <path d="M8 14C8 12.895 8.895 12 10 12C11.105 12 12 12.895 12 14C12 15.105 11.105 16 10 16C8.895 16 8 15.105 8 14Z" fill="#56ECAD"/>
+              <path d="M16 14C16 12.895 16.895 12 18 12C19.105 12 20 12.895 20 14C20 15.105 19.105 16 18 16C16.895 16 16 15.105 16 14Z" fill="#56ECAD"/>
+              <path d="M24 14C24 12.895 24.895 12 26 12C27.105 12 28 12.895 28 14C28 15.105 27.105 16 26 16C24.895 16 24 15.105 24 14Z" fill="#404040"/>
+              <path d="M0 20C0 18.895 0.895 18 2 18C3.105 18 4 18.895 4 20C4 21.105 3.105 22 2 22C0.895 22 0 21.105 0 20Z" fill="#404040"/>
+              <path d="M8 20C8 18.895 8.895 18 10 18C11.105 18 12 18.895 12 20C12 21.105 11.105 22 10 22C8.895 22 8 21.105 8 20Z" fill="#56ECAD"/>
+              <path d="M16 20C16 18.895 16.895 18 18 18C19.105 18 20 18.895 20 20C20 21.105 19.105 22 18 22C16.895 22 16 21.105 16 20Z" fill="#56ECAD"/>
+              <path d="M24 20C24 18.895 24.895 18 26 18C27.105 18 28 18.895 28 20C28 21.105 27.105 22 26 22C24.895 22 24 21.105 24 20Z" fill="#404040"/>
+              <path d="M0 26C0 24.895 0.895 24 2 24C3.105 24 4 24.895 4 26C4 27.105 3.105 28 2 28C0.895 28 0 27.105 0 26Z" fill="#56ECAD"/>
+              <path d="M8 26C8 24.895 8.895 24 10 24C11.105 24 12 24.895 12 26C12 27.105 11.105 28 10 28C8.895 28 8 27.105 8 26Z" fill="#56ECAD"/>
+              <path d="M16 26C16 24.895 16.895 24 18 24C19.105 24 20 24.895 20 26C20 27.105 19.105 28 18 28C16.895 28 16 27.105 16 26Z" fill="#56ECAD"/>
+              <path d="M24 26C24 24.895 24.895 24 26 24C27.105 24 28 24.895 28 26C28 27.105 27.105 28 26 28C24.895 28 24 27.105 24 26Z" fill="#56ECAD"/>
+            </g>
+          </g>
+          <defs>
+            <clipPath id="yak-logo-hover-clip"><rect width="28" height="28" fill="white"/></clipPath>
+            <clipPath id="yak-logo-hover-clip2"><rect width="28" height="28" fill="white"/></clipPath>
+          </defs>
+        </svg>
+      </a>
+      <div class="nav__links">
+        <a href="../photography.html" class="nav__link">
+          <span class="nav__link-text">Photography</span>
+          <span class="nav__link-text--hover">Photography</span>
+        </a>
+        <a href="../about.html" class="nav__link">
+          <span class="nav__link-text">About</span>
+          <span class="nav__link-text--hover">About</span>
+        </a>
+        <a href="mailto:chizyke@gmail.com" class="btn btn-nav">Say Hello</a>
+      </div>
+      <button class="nav__hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav__mobile-overlay">
+      <div class="nav__mobile-links">
+        <a href="../photography.html" class="nav__link">
+          <span class="nav__link-text">Photography</span>
+          <span class="nav__link-text--hover">Photography</span>
+        </a>
+        <a href="../about.html" class="nav__link">
+          <span class="nav__link-text">About</span>
+          <span class="nav__link-text--hover">About</span>
+        </a>
+        <a href="mailto:chizyke@gmail.com" class="btn btn-nav">Say Hello</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="cs-hero">
+    <div class="container">
+      <div class="cs-hero__title-group">
+        <h1 class="heading-lg cs-hero__company animate-on-scroll">Yakchat</h1>
+        <p class="cs-hero__subtitle animate-on-scroll animate-delay-1">Integrating Whatsapp chat</p>
+      </div>
+      <p class="body-lg cs-hero__summary animate-on-scroll animate-delay-2">Yakchat—a conversational tool integrating SMS functionality into Microsoft Teams and Microsoft 365, aims to expand its user base and improve the overall messaging experience by incorporating a widely-used messaging service. WhatsApp, with its extensive global user base, presented the perfect opportunity for this integration.</p>
+
+      <!-- Metadata Grid -->
+      <div class="cs-meta animate-on-scroll animate-delay-3">
+        <div class="cs-meta__item">
+          <p class="cs-meta__label">What I did</p>
+          <p class="cs-meta__value">User Research<br>Product Design<br>Prototyping</p>
+        </div>
+        <div class="cs-meta__item">
+          <p class="cs-meta__label">The Team</p>
+          <p class="cs-meta__value">1x Product Manager<br>1x Product Designer<br>2x Engineers</p>
+        </div>
+        <div class="cs-meta__item">
+          <p class="cs-meta__label">Industry</p>
+          <p class="cs-meta__value">B2B2C SaaS<br>Communication</p>
+        </div>
+        <div class="cs-meta__item">
+          <p class="cs-meta__label">Date</p>
+          <p class="cs-meta__value">2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cover Image -->
+  <div class="cs-cover">
+    <div class="container">
+      <img src="../assets/images/case-studies/yakchat-cover.png" alt="Yakchat inbox case study cover image" class="animate-on-scroll">
+    </div>
+  </div>
+
+  <!-- Section 1: Old Message Box -->
+  <section class="cs-section">
+    <div class="container">
+      <h2 class="heading-md cs-section__title animate-on-scroll">Old message box: SMS & MMS only</h2>
+      <p class="body-lg cs-section__text animate-on-scroll">Previously, the old message box supported only SMS and MMS functionalities. This limited capability constrained Yakchat's potential reach and user engagement. The challenge lay in seamlessly integrating WhatsApp's extensive functionality while preserving Yakchat's intuitive user interface.</p>
+      <div class="cs-section__image animate-on-scroll">
+        <img src="../assets/images/case-studies/yakchat-old-message-box.png" alt="Yakchat old message box" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: First Roll Out -->
+  <section class="cs-section">
+    <div class="container">
+      <h2 class="heading-md cs-section__title animate-on-scroll">First roll out: Laying the Foundation for Future Expansion</h2>
+      <p class="body-lg cs-section__text animate-on-scroll">The initial rollout of Yakchat's redesigned message textbox marked a significant milestone in the product's evolution. This phase focused on overhauling the existing interface to accommodate future enhancements, such as the addition of <span style="color: #808080">new icons</span> and <span style="color: #808080">WhatsApp integration</span>. The strategic redesign laid a solid foundation for these future improvements, ensuring a seamless user experience as new functionalities were introduced.</p>
+      <div class="cs-section__image animate-on-scroll">
+        <img src="../assets/images/case-studies/yakchat-first-rollout.png" alt="Yakchat inbox first roll out" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: WhatsApp Integration -->
+  <section class="cs-section">
+    <div class="container">
+      <h2 class="heading-md cs-section__title animate-on-scroll">Second roll out: Introduction of WhatsApp Integration</h2>
+      <p class="body-lg cs-section__text animate-on-scroll">Yakchat's strategic move to integrate WhatsApp into its messaging platform marked a pivotal enhancement in its service offering. This integration allowed users to send WhatsApp messages directly to contacts who are WhatsApp-enabled, significantly broadening the scope and functionality of Yakchat. This feature was introduced following extensive user feedback and market analysis, aiming to provide a more seamless and versatile communication experience.</p>
+      <div class="cs-section__image animate-on-scroll">
+        <img src="../assets/images/case-studies/yakchat-whatsapp-integration.png" alt="Yakchat inbox with WhatsApp integration" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: WhatsApp Templates -->
+  <section class="cs-section">
+    <div class="container">
+      <h2 class="heading-sm cs-section__title animate-on-scroll">Extending Communication Beyond the 24-Hour Window</h2>
+      <p class="body-lg cs-section__text animate-on-scroll">To enhance the seamless integration of WhatsApp into Yakchat and address the limitations of WhatsApp's 24-hour messaging window, we introduced WhatsApp templates. This feature allows users to send messages to recipients even after the 24-hour window has expired, ensuring uninterrupted communication and improving user experience.</p>
+      <div class="cs-section__image animate-on-scroll">
+        <video autoplay muted loop playsinline>
+          <source src="../assets/videos/yakchat-whatsapp-template.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p class="body-lg cs-section__text animate-on-scroll">While the overall structure of the template remains fixed, users can personalize certain parts of the message to suit specific communication needs. All templates are pre-approved by WhatsApp to ensure compliance with their messaging policies and standards.</p>
+      <div class="cs-section__image animate-on-scroll">
+        <img src="../assets/images/case-studies/yakchat-whatsapp-template.png" alt="Yakchat WhatsApp template" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Enhanced Messaging -->
+  <section class="cs-section">
+    <div class="container">
+      <h2 class="heading-sm cs-section__title animate-on-scroll">Enhanced Messaging Experience</h2>
+      <p class="body-lg cs-section__text animate-on-scroll">Building upon the successful integration of WhatsApp and introduction of WhatsApp templates, Yakchat's second rollout focused on further enriching the messaging experience. This phase introduced new icons for intuitive navigation and robust features such as quick replies, aimed at enhancing communication efficiency and user satisfaction.</p>
+      <div class="cs-section__image animate-on-scroll">
+        <video autoplay muted loop playsinline>
+          <source src="../assets/videos/yakchat-enhanced-messaging.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: Impact -->
+  <section class="cs-section">
+    <div class="container">
+      <h2 class="heading-md cs-section__title animate-on-scroll">Transformative Impact</h2>
+      <p class="body-lg cs-section__text animate-on-scroll">This redesign had a transformative impact on Yakchat, enhancing its messaging capabilities, expanding its user base, and improving overall user satisfaction. By redesigning and enhancing the message textbox and seamlessly integrating WhatsApp messaging, Yakchat drove business growth and solidified its reputation as a leader in innovative communication solutions. The initiative's immediate <span style="color: #808080">200% expansion in reach</span> underscores its effectiveness in acquiring new users and enhancing platform adoption, setting a strong foundation for future success and continued innovation.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__copyright">&copy; Iyke Anyanwu <span class="footer__year"></span></p>
+      <div class="footer__links">
+        <a href="https://www.linkedin.com/in/iyke-anyanwu-838899b5/" target="_blank" rel="noopener" class="footer__link">
+          <span class="footer__link-text">LinkedIn</span>
+          <span class="footer__link-text--hover">LinkedIn</span>
+        </a>
+        <a href="https://www.instagram.com/inquisitiv_1/" target="_blank" rel="noopener" class="footer__link">
+          <span class="footer__link-text">Instagram</span>
+          <span class="footer__link-text--hover">Instagram</span>
+        </a>
+        <a href="https://medium.com/@Iyke_a" target="_blank" rel="noopener" class="footer__link">
+          <span class="footer__link-text">Medium</span>
+          <span class="footer__link-text--hover">Medium</span>
+        </a>
+        <a href="https://drive.google.com/file/d/137ny5ss5ld0WT86KIVM2Rvil7nM5h2qX/view" target="_blank" rel="noopener" class="footer__link">
+          <span class="footer__link-text">Resume</span>
+          <span class="footer__link-text--hover">Resume</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
