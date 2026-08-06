@@ -4,34 +4,26 @@ Static rebuild of https://iykeanyanwu.framer.website — a plain HTML/CSS/JS por
 
 What's included
 - `index.html` — Home (hero + case studies)
-- `about.html` — About
-- `photography.html` — Photography gallery
-- `case-studies/` — Individual case study pages (yakchat, flinkit, hetrics)
+- `about.html` — About (linked as `/about`)
+- `photography.html` — Photography gallery (linked as `/photography`)
+- `case-studies/` — Individual case study pages (yakchat, flinkit, hetrics), linked as `/case-studies/<name>`
 - `css/` — stylesheets
 - `js/` — minimal JS (scroll animations + mobile menu)
 - `assets/` — images and videos
+- `server.py` — local dev server that maps `/about` → `about.html` like GitHub Pages
 
 How to run locally
-1. From the repository root start a static HTTP server (Python 3 recommended):
+`server.py` serves extensionless URLs (`/about` → `about.html`) exactly like GitHub Pages, so nav clicks work locally.
+
+1. From the repository root start the server:
 
 ```
-python3 -m http.server 8080
+python3 server.py
 ```
 
-2. Open `http://localhost:8080` in your browser.
+2. Open `http://localhost:8000` in your browser (pass a port as an argument to change it).
 
-Alternatives
-- With npx/http-server:
-
-```
-npx http-server -p 8080
-```
-
-- With `serve` (if installed):
-
-```
-serve -s . -l 8080
-```
+Alternative: `npx serve -p 8080` also serves clean URLs if you have Node 18+. Note that plain `python3 -m http.server` can't resolve extensionless URLs (e.g. `/about`), so nav clicks would 404 locally.
 
 Development notes
 - No build step — files are static. Edit HTML/CSS/JS directly.
@@ -39,4 +31,7 @@ Development notes
 - Images and videos live under `assets/`. To add a new case study:
   1. Put images in `assets/images/case-studies/`.
   2. Copy `case-studies/yakchat.html` → `case-studies/your-case.html` and update content.
-  3. Add a card in `index.html` linking to the new page.
+  3. Add a card in `index.html` linking to `case-studies/your-case` (no `.html`, no trailing slash).
+
+URLs
+- GitHub Pages serves `about.html` at both `/about.html` and `/about` (extensionless), so all internal links omit the `.html` extension and use no trailing slash (e.g. `/about`, `/case-studies/yakchat`).
