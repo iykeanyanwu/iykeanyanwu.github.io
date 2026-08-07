@@ -1,6 +1,7 @@
 /* ============================================
    Main JavaScript
    - Scroll animations (IntersectionObserver)
+   - Scroll-triggered video playback
    - Mobile hamburger menu
    ============================================ */
 
@@ -32,6 +33,38 @@
     );
 
     elements.forEach((el) => observer.observe(el));
+  }
+
+  // ============================================
+  // Scroll-triggered Video Playback
+  // ============================================
+  function initVideoPlayback() {
+    const videos = document.querySelectorAll('video[playsinline]');
+
+    if (!videos.length || !('IntersectionObserver' in window)) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const video = entry.target;
+          if (entry.isIntersecting) {
+            const promise = video.play();
+            if (promise && promise.catch) {
+              promise.catch(() => {});
+            }
+          } else {
+            video.pause();
+          }
+        });
+      },
+      {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.25,
+      }
+    );
+
+    videos.forEach((video) => observer.observe(video));
   }
 
   // ============================================
@@ -82,6 +115,7 @@
   // ============================================
   document.addEventListener('DOMContentLoaded', () => {
     initScrollAnimations();
+    initVideoPlayback();
     initMobileMenu();
     initCopyrightYear();
   });
