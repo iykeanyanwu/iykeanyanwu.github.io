@@ -2,8 +2,7 @@
    Base Styles — Reset, Variables, Typography
    ============================================ */
 
-/* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+/* Google Fonts (loaded via <link> in page <head> to avoid render-blocking @import) */
 
 /* Canela (self-hosted) */
 @font-face {
