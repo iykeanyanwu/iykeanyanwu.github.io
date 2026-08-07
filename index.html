@@ -18,6 +18,10 @@
   <meta name="twitter:title" content="Iyke Anyanwu | Product Designer">
   <meta name="twitter:description" content="Iyke is a Product Designer crafting digital experiences that solve real problems and elevate people. I have experience designing end-to-end digital experiences for both business and consumer-facing apps.">
   <meta name="twitter:image" content="https://iykeanyanwu.com/assets/images/social-preview.png">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/nav.css">
   <link rel="stylesheet" href="css/home.css">
@@ -132,7 +136,7 @@
 
       <!-- Case Study 1: Simple - Patient -->
       <article class="case-study-card animate-on-scroll">
-        <lottie-player class="case-study-card__motion" id="simple-motion" src="assets/videos/simple-motion.json" background="transparent" speed="1" autoplay loop></lottie-player>
+        <dotlottie-player class="case-study-card__motion" id="simple-motion" src="assets/videos/simple-motion.lottie" background="transparent" speed="1" autoplay loop></dotlottie-player>
         <div class="case-study-card__header">
           <h2 class="heading-sm">Simple: Reimagining patient access to care.</h2>
           <span class="case-study-card__year">2025</span>
@@ -233,7 +237,7 @@
     </div>
   </footer>
 
-  <script src="https://unpkg.com/@lottiefiles/lottie-player@1.7.1/dist/lottie-player.js"></script>
+  <script defer src="https://unpkg.com/@dotlottie/player-component@2.7.12/dist/dotlottie-player.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
