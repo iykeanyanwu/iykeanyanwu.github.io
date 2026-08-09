@@ -38,21 +38,43 @@
   // ============================================
   // Scroll-triggered Video Playback
   // ============================================
+  function initDesktopVideoQuality() {
+    const video = document.getElementById('simple-motion-video');
+
+    // The mobile source (single <source>, no media query) is what keeps
+    // autoplay reliable on touch devices. Upgrade to the 1920x1080 source
+    // only on desktop viewports, where muted autoplay is unrestricted.
+    if (!video || !window.matchMedia('(min-width: 769px)').matches) return;
+
+    video.src = 'assets/videos/simple-motion-desktop.mp4';
+    video.load();
+  }
+
+  // ============================================
+  // Scroll-triggered Video Playback
+  // ============================================
   function initVideoPlayback() {
     const videos = document.querySelectorAll('video[playsinline]');
 
     if (!videos.length || !('IntersectionObserver' in window)) return;
+
+    const tryPlay = (video) => {
+      video.muted = true; // ensure muted so autoplay is always allowed
+      const promise = video.play();
+      if (promise && promise.catch) {
+        promise.catch(() => {});
+      }
+    };
 
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           const video = entry.target;
           if (entry.isIntersecting) {
-            const promise = video.play();
-            if (promise && promise.catch) {
-              promise.catch(() => {});
-            }
+            video.dataset.visible = '1';
+            tryPlay(video);
           } else {
+            video.dataset.visible = '';
             video.pause();
           }
         });
@@ -64,7 +86,14 @@
       }
     );
 
-    videos.forEach((video) => observer.observe(video));
+    videos.forEach((video) => {
+      // If the initial autoplay attempt ran before the source had loaded
+      // (e.g. poster + metadata preload), retry once data is ready.
+      video.addEventListener('loadeddata', () => {
+        if (video.dataset.visible) tryPlay(video);
+      });
+      observer.observe(video);
+    });
   }
 
   // ============================================
@@ -115,6 +144,7 @@
   // ============================================
   document.addEventListener('DOMContentLoaded', () => {
     initScrollAnimations();
+    initDesktopVideoQuality();
     initVideoPlayback();
     initMobileMenu();
     initCopyrightYear();
