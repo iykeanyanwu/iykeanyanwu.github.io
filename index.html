@@ -136,7 +136,11 @@
 
       <!-- Case Study 1: Simple - Patient -->
       <article class="case-study-card animate-on-scroll">
-        <dotlottie-player class="case-study-card__motion" id="simple-motion" src="assets/videos/simple-motion.lottie" background="transparent" speed="1" autoplay loop></dotlottie-player>
+        <div class="case-study-card__motion">
+          <video autoplay muted loop playsinline poster="assets/videos/simple-motion-poster.jpg">
+            <source src="assets/videos/simple-motion.mp4" type="video/mp4">
+          </video>
+        </div>
         <div class="case-study-card__header">
           <h2 class="heading-sm">Simple: Reimagining patient access to care.</h2>
           <span class="case-study-card__year">2025</span>
@@ -237,7 +241,6 @@
     </div>
   </footer>
 
-  <script defer src="js/vendor/dotlottie-player.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
