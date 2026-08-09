@@ -9,6 +9,20 @@
   'use strict';
 
   // ============================================
+  // Mobile motion animation renderer
+  // The SVG renderer re-renders the full 1920x1080 scene (incl. blur
+  // drop-shadow) every frame, which stalls on mobile GPUs. Use the
+  // lighter canvas renderer on touch devices; keep SVG on desktop.
+  // Must run during parse, before the deferred player script loads.
+  // ============================================
+  var simpleMotion = document.getElementById('simple-motion');
+  var isTouch = window.matchMedia('(pointer: coarse)').matches;
+  var isSmallScreen = window.matchMedia('(max-width: 768px)').matches;
+  if (simpleMotion && (isTouch || isSmallScreen)) {
+    simpleMotion.setAttribute('renderer', 'canvas');
+  }
+
+  // ============================================
   // Scroll Animation with IntersectionObserver
   // ============================================
   function initScrollAnimations() {
