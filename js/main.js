@@ -75,7 +75,9 @@
             tryPlay(video);
           } else {
             video.dataset.visible = '';
-            video.pause();
+            if (video.currentTime > 0 && !video.paused) {
+              video.pause();
+            }
           }
         });
       },
@@ -86,13 +88,33 @@
       }
     );
 
-    videos.forEach((video) => {
-      // If the initial autoplay attempt ran before the source had loaded
-      // (e.g. poster + metadata preload), retry once data is ready.
-      video.addEventListener('loadeddata', () => {
-        if (video.dataset.visible) tryPlay(video);
+    const gestureEvents = ['pointerdown', 'touchstart', 'click', 'keydown'];
+
+    const unlockOnGesture = () => {
+      gestureEvents.forEach((eventName) => {
+        document.removeEventListener(eventName, unlockOnGesture, true);
       });
+      videos.forEach((video) => {
+        video.dataset.visible = '1';
+        tryPlay(video);
+      });
+    };
+
+    videos.forEach((video) => {
+      video.defaultMuted = true;
+      video.muted = true;
+      video.playsInline = true;
+      video.preload = 'auto';
+
+      video.addEventListener('loadeddata', () => {
+        if (video.paused || video.currentTime === 0) tryPlay(video);
+      });
+
       observer.observe(video);
+    });
+
+    gestureEvents.forEach((eventName) => {
+      document.addEventListener(eventName, unlockOnGesture, true);
     });
   }
 
